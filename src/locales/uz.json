@@ -1,0 +1,41 @@
+{
+    "header": {
+        "home": "Bosh sahifa",
+        "about": "Men haqimda",
+        "skills": "Ko'nikmalar",
+        "portfolio": "Portfolio",
+        "contact": "Aloqa",
+        "language": "Til"
+    },
+    "hero": {
+        "greeting": "Salom, men",
+        "role": "Flutter Dasturchi",
+        "description": "Toza kod va silliq animatsiyalar bilan yuqori sifatli mobil ilovalar yarataman.",
+        "cta": "Men bilan bog'lanish"
+    },
+    "about": {
+        "title": "Men haqimda",
+        "description": "Yuqori sifatli mobil ilovalarni yaratishga qaratilgan Flutter dasturchisi. State Management, REST API integratsiyasi va Firebase xizmatlarida tajribaga ega."
+    },
+    "skills": {
+        "title": "Mening Ko'nikmalarim"
+    },
+    "experience": {
+        "title": "Ish tajribasi",
+        "current": "Hozirgacha",
+        "description_perfona": "Mobil ilovalarni ishlab chiqishda samaradorlik va foydalanuvchi uchun qulay bo'lishiga e'tibor qarataman. Jamoada ishlash, mas'uliyat va sifat – mening ustuvor qadriyatlarim."
+    },
+    "education": {
+        "title": "Ta'lim"
+    },
+    "projects": {
+        "title": "Loyihalar",
+        "view_more": "Ko'proq ko'rish"
+    },
+    "contact": {
+        "title": "Bog'lanish",
+        "phone": "Telefon",
+        "email": "Email",
+        "telegram": "Telegram"
+    }
+}

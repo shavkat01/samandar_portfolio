@@ -1,0 +1,41 @@
+{
+    "header": {
+        "home": "Home",
+        "about": "About",
+        "skills": "Skills",
+        "portfolio": "Portfolio",
+        "contact": "Contact",
+        "language": "Language"
+    },
+    "hero": {
+        "greeting": "Hello, I am",
+        "role": "Flutter Developer",
+        "description": "Building high-quality mobile applications with clean code and smooth animations.",
+        "cta": "Contact Me"
+    },
+    "about": {
+        "title": "About Me",
+        "description": "Passionate Flutter Developer focused on building high-quality mobile applications. Proficient in implementing State Management, REST API integration, and Firebase services."
+    },
+    "skills": {
+        "title": "My Skills"
+    },
+    "experience": {
+        "title": "Experience",
+        "current": "Present",
+        "description_perfona": "Working on mobile applications, focusing on efficiency and user convenience. Teamwork and quality are my top priorities."
+    },
+    "education": {
+        "title": "Education"
+    },
+    "projects": {
+        "title": "Projects",
+        "view_more": "View More"
+    },
+    "contact": {
+        "title": "Get in Touch",
+        "phone": "Phone",
+        "email": "Email",
+        "telegram": "Telegram"
+    }
+}
