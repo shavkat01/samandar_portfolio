@@ -10,12 +10,14 @@ const { t } = useI18n()
       <div class="flex flex-col md:flex-row items-center gap-12">
         <!-- Image/Visual Column -->
         <div class="w-full md:w-1/2 flex justify-center" v-motion-slide-visible-once-left>
-          <div class="relative w-full max-w-md aspect-square rounded-2xl overflow-hidden shadow-2xl border border-white/10 group">
-             <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary/20 group-hover:opacity-100 opacity-0 transition-opacity duration-500"></div>
-             <!-- Placeholder for About Image -->
-             <div class="w-full h-full bg-dark/50 flex items-center justify-center text-gray-500">
-               <span class="text-4xl">👨‍💻</span>
-             </div>
+          <div
+            class="relative w-full max-w-md aspect-square rounded-2xl overflow-hidden shadow-2xl border border-white/10 group">
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary/20 group-hover:opacity-100 opacity-0 transition-opacity duration-500">
+            </div>
+            <!-- Placeholder for About Image -->
+            <img src="/images/samandar.png" alt="About Samandar"
+              class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700" />
           </div>
         </div>
 
@@ -25,7 +27,7 @@ const { t } = useI18n()
             <span class="w-12 h-1 bg-primary rounded-full"></span>
             {{ t('about.title') }}
           </h2>
-          
+
           <p class="text-gray-300 text-lg leading-relaxed mb-6">
             {{ t('about.description') }}
           </p>

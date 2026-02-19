@@ -1,32 +1,18 @@
 <script setup>
+import { computed } from 'vue'
+import { useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { ExternalLink as ExternalLinkIcon, Smartphone as SmartphoneIcon } from 'lucide-vue-next'
+import { useProjects } from '../data/projects'
 
 const { t } = useI18n()
+const router = useRouter()
 
-const projects = [
-  {
-    title: 'Sayqal school',
-    category: 'Education',
-    description: 'O\'quvchilar va ustozlar uchun online test ishlash ilovasi. 500+ foydalanuvchi.',
-    tech: ['Bloc', 'Clean Architecture', 'GetIt', 'Hive'],
-    image: 'https://placehold.co/600x400/1e293b/ffffff?text=Sayqal+School', // Will replace later
-    links: [
-      { name: 'Play Store', url: 'https://play.google.com/store/apps/details?id=uz.sayqal_school', icon: SmartphoneIcon },
-      { name: 'App Store', url: 'https://apps.apple.com/us/app/sayqal-school/id6756007645', icon: SmartphoneIcon }
-    ]
-  },
-  {
-    title: 'Online Market app',
-    category: 'E-commerce',
-    description: 'Uy jihozlari savdosiga mo\'ljallangan onlayn do\'kon. Firebase, Bloc va Clean Architecture.',
-    tech: ['Bloc', 'Firebase', 'Clean Arch', 'GoRouter'],
-    image: 'https://placehold.co/600x400/1e293b/ffffff?text=Online+Market', // Will replace later
-    links: [
-      { name: 'Details', url: '#', icon: ExternalLinkIcon }
-    ]
-  }
-]
+const projects = computed(() => useProjects(t))
+
+const goToProject = (id) => {
+  router.push({ name: 'project-detail', params: { id } })
+}
 </script>
 
 <template>
@@ -38,22 +24,31 @@ const projects = [
       </h2>
 
       <div class="grid md:grid-cols-2 gap-8">
-        <div v-for="(project, index) in projects" :key="project.title"
-          class="group relative rounded-2xl overflow-hidden bg-white/5 border border-white/10 hover:border-primary/50 transition-all duration-500"
+        <div v-for="(project, index) in projects" :key="project.title" @click="goToProject(project.id)"
+          class="group relative rounded-2xl overflow-hidden bg-white/5 border border-white/10 hover:border-primary/50 transition-all duration-500 cursor-pointer"
           v-motion-slide-visible-once-bottom :delay="index * 100">
-          <!-- Image -->
-          <div class="aspect-video overflow-hidden">
+          <!-- Image / Logo Area -->
+          <div
+            class="aspect-video relative overflow-hidden bg-gradient-to-br from-[#1e293b] to-[#0f172a] flex items-center justify-center p-10 group-hover:from-[#1e293b] group-hover:to-[#1e293b] transition-all duration-500">
+            <!-- Glow Effect -->
+            <div
+              class="absolute inset-0 bg-primary/20 blur-[60px] opacity-0 group-hover:opacity-40 transition-opacity duration-700">
+            </div>
+
             <img :src="project.image" :alt="project.title"
-              class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
+              class="relative rounded-full object-contain filter drop-shadow-xl transform group-hover:scale-105 transition-transform duration-500" />
           </div>
 
           <!-- Content -->
           <div class="p-6">
             <div class="flex justify-between items-start mb-4">
               <div>
-                <span class="text-primary text-sm font-medium">{{ project.category }}</span>
-                <h3 class="text-xl font-bold text-white mt-1 group-hover:text-primary transition-colors">{{
-                  project.title }}</h3>
+                <span class="text-primary text-xs font-bold tracking-wider uppercase mb-2 block">{{ project.category
+                }}</span>
+                <h3
+                  class="text-2xl font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-secondary transition-all duration-300">
+                  {{ project.title }}
+                </h3>
               </div>
             </div>
 

@@ -30,7 +30,8 @@
     },
     "projects": {
         "title": "Projects",
-        "view_more": "View More"
+        "view_more": "View More",
+        "sayqal_desc": "A platform for subject Olympiads among schools in the republic. Students can participate in online tests and competitions in mathematics, physics, chemistry, computer science, and other subjects. The platform allows users to view resources, rankings, and improve their learning process individually."
     },
     "contact": {
         "title": "Get in Touch",

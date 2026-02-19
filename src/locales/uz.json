@@ -30,7 +30,8 @@
     },
     "projects": {
         "title": "Loyihalar",
-        "view_more": "Ko'proq ko'rish"
+        "view_more": "Ko'proq ko'rish",
+        "sayqal_desc": "Respublika maktablar o'rtasida o'yinlagan fan olimpiadalari platformasi bo'lib, o'quvchilarga matematika, fizika, kimyo, informatika va boshqa fanlar bo'yicha onlayn testlar va musobaqalarda ishtirok etadi. Platforma foydalanuvchilarga o'z resurslarini, reytinglarni ko'rish va o'quv jarayonini individual yaxshilashni taqdim etadi."
     },
     "contact": {
         "title": "Bog'lanish",

@@ -34,8 +34,11 @@ const changeLocale = (lang) => {
           </DisclosureButton>
         </div>
         <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
-          <div class="flex flex-shrink-0 items-center">
-            <h1 class="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+          <div class="flex flex-shrink-0 items-center gap-3">
+            <img src="/images/samandar.png" alt="Samandar Logo"
+              class="h-10 w-10 rounded-full object-cover border-2 border-primary/50" />
+            <h1
+              class="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent hidden sm:block">
               Samandar | Flutter Dev
             </h1>
           </div>
